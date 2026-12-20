@@ -1,0 +1,99 @@
+{
+  // ── Поведение и управление (без изменений) ──
+  "agent": {
+    "button": false,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "format_on_save": "off",
+  "remove_trailing_whitespace_on_save": false,
+  "cli_default_open_behavior": "new_window",
+  "git_panel": { "dock": "left" },
+  "vim_mode": true,
+  "vim": { "default_mode": "normal" },
+  "base_keymap": "VSCode",
+  "which_key": { "enabled": true, "delay_ms": 1000 },
+  "diff_view_style": "split",
+  "session": { "trust_all_worktrees": true },
+  "file_scan_depth": 0,
+  "active_pane_modifiers": { 
+    "border_size": 2,
+    "inactive_opacity": 0.5 
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "git": {
+    "date_format": "locale",
+    "diff_base": "head",
+    "inline_blame": {
+      "show_commit_summary": false,
+      "location": "status_bar"
+    }
+  },
+  "lsp": {
+    "intelephense": {
+      "settings": {
+        "diagnostics": {
+          // "undefinedVariables": "off"
+        },
+        "environment": {
+          "shortOpenTag": true,
+          "includePaths": ["C:\\Users\\goradef\\Desktop\\order.ths.php\\src"]
+        }
+      }
+    }
+  },
+
+  // ── Тема и иконки ──
+  "theme": {
+    "mode": "dark",
+    "light": "Rosé Pine Dawn",
+    "dark": "macOS Classic Dark"
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "VSCode Icons for Zed (Dark Official Icons)"
+  },
+
+  // ── Шрифты и ритм текста ──
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_size": 14,
+  "buffer_line_height": { "custom": 1.65 },
+  "ui_font_size": 14,
+  "terminal": {
+    "font_family": "JetBrains Mono",
+    "font_size": 13
+  },
+
+  // ── Чистый редактор ──
+  "minimap": { "show": "always" },
+  "cursor_blink": false,
+  "current_line_highlight": "gutter",
+  "show_whitespaces": "none",
+  "indent_guides": { "enabled": false },
+  "scrollbar": { "show": "never" },
+  "gutter": { "folds": false, "runnables": false },
+  "inlay_hints": { "enabled": false },
+  "soft_wrap": "prefer_line",
+  "centered_layout": { "left_padding": 0.2, "right_padding": 0.2 },
+
+  // ── Вкладки и панели ──
+  "tabs": { "file_icons": true, "git_status": true },
+  "tab_bar": { "show_nav_history_buttons": false },
+  "toolbar": { "breadcrumbs": false, "quick_actions": false },
+  "project_panel": {
+    "dock": "right",
+    "indent_guides": { "show": "never" }
+  },
+
+  // ── Лишние кнопки в статус-баре ──
+  "collaboration_panel": { "button": false },
+  "chat_panel": { "button": "never" },
+  "notification_panel": { "button": false },
+  "outline_panel": { "button": false }
+}
+
